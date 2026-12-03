@@ -56,4 +56,4 @@ jobs:
       - name: Measure the coverage
         run: |
           python -m coverage run --source=src -m pytest tests -q
-          python -m coverage report -m --fail-under=90
+          python -m coverage report -m --fail-under=93
