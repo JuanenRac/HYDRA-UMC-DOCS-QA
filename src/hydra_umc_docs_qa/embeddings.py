@@ -34,6 +34,7 @@ from dataclasses import dataclass, replace
 from typing import Callable, Sequence
 
 from .index import SearchResult, TfidfIndex, _coverage, analyze
+from hydra_umc_docs_qa.finite import is_finite
 
 Embedder = Callable[[list[str]], Sequence[Sequence[float]]]
 
@@ -86,7 +87,7 @@ def _normalised(vectors: Sequence[Sequence[float]], expected: int) -> list[tuple
     dimension = None
     for vector in vectors:
         values = tuple(float(v) for v in vector)
-        if not values or any(not math.isfinite(v) for v in values):
+        if not values or any(not is_finite(v) for v in values):
             raise EmbeddingError("the embedder returned an empty vector or one with a value that is not finite")
         if dimension is None:
             dimension = len(values)
