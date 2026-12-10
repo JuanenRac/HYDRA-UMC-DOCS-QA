@@ -32,6 +32,7 @@ from .corpus import CorpusManifest, collect
 from .extract import best_sentence
 from .index import TfidfIndex, answerable, build_index, search
 from .ingest import RejectedDocument, ingest_allowed_markdown_files
+from .host_guard import HostGuardMixin
 
 
 def build_server_index(
@@ -124,7 +125,7 @@ def _query_params(handler: BaseHTTPRequestHandler) -> dict[str, str]:
 MAX_TOP_K = 50
 
 
-class Handler(HealthRouteMixin, MetricsHandlerMixin, BaseHTTPRequestHandler):
+class Handler(HostGuardMixin, HealthRouteMixin, MetricsHandlerMixin, BaseHTTPRequestHandler):
     server: "DocsQaServer"
     metrics_service = "hydra-umc-docs-qa"
     metrics_version = __version__
