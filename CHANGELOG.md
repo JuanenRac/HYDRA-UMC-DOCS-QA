@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here.
 
-## [Unreleased]
+## [0.2.3] - Hardening and fixes
 
 - **The same word is found however its characters were written:** text taken from a PDF or from macOS (accents as separate marks), ligatures and full-width or half-width characters did not match the word typed normally, so the answer was "no source". Documents and questions are now normalised (Unicode NFKC) and case-folded before they are cut into words, and a cached index is built again.
 
