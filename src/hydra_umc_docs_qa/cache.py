@@ -37,7 +37,8 @@ from .index import TfidfIndex
 from .ingest import DocChunk, RejectedDocument, RejectionReason
 
 # 2: JSON instead of pickle (a version 1 file is a .pkl and is never read)
-_CACHE_FORMAT_VERSION = 3
+# 4: the text is normalised (NFKC) and case-folded before it is cut into words
+_CACHE_FORMAT_VERSION = 4
 
 
 def cache_dir() -> Path:

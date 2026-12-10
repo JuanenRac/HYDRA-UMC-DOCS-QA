@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import math
 import re
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass, field
 
@@ -58,8 +59,13 @@ def _cjk_bigrams(run: str) -> list[str]:
 def tokenize(text: str) -> list[str]:
     """Lowercase tokenization - real for ASCII, accented-Latin AND CJK
     text alike, with the same normalization shared by indexing and
-    querying (both call this one function)."""
-    text = text.lower()
+    querying (both call this one function).
+
+    The text is put in one Unicode form first (NFKC) and case-folded, so an
+    accent written as a letter plus a mark (text taken from a PDF or from
+    macOS), a ligature and a full-width or half-width character match the
+    same word typed normally."""
+    text = unicodedata.normalize("NFKC", unicodedata.normalize("NFKC", text).casefold())
     tokens: list[str] = []
     for match in _SCAN_RE.finditer(text):
         run = match.group(0)
