@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here.
 
+## [Unreleased]
+
+- **A test keeps the answer of `GET /query` in the shape the server relays:** HYDRA-UMC-SERVER answers `GET /api/docs/search` from this service and refuses anything that does not look like its answer, so `tests/test_server_relay_shape.py` checks that every result still carries its citation (`source#section@sha256`), the document, the heading, the text, the score, the share of the words found and, with `extractive=1`, the sentence that answers; that the corpus still says whether it is signed, for which release and when it was built; that a question nothing answers gives no section and a reason; that a long section is delivered whole for the server to cut; and that the number of sections asked for is honoured up to 20.
+
 ## [0.2.3] - Hardening and fixes
 
 - **The same word is found however its characters were written:** text taken from a PDF or from macOS (accents as separate marks), ligatures and full-width or half-width characters did not match the word typed normally, so the answer was "no source". Documents and questions are now normalised (Unicode NFKC) and case-folded before they are cut into words, and a cached index is built again.
