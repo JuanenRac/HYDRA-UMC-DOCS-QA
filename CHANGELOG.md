@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- **No workflow runs on a timer any more:** the scheduled triggers (and the notice sent to the central dashboard, where there was one) are removed, so GitHub Actions only works on the software of this repository when it changes or when a person starts it.
+
 - **A test keeps the answer of `GET /query` in the shape the server relays:** HYDRA-UMC-SERVER answers `GET /api/docs/search` from this service and refuses anything that does not look like its answer, so `tests/test_server_relay_shape.py` checks that every result still carries its citation (`source#section@sha256`), the document, the heading, the text, the score, the share of the words found and, with `extractive=1`, the sentence that answers; that the corpus still says whether it is signed, for which release and when it was built; that a question nothing answers gives no section and a reason; that a long section is delivered whole for the server to cut; and that the number of sections asked for is honoured up to 20.
 
 ## [0.2.3] - Hardening and fixes
