@@ -1,3 +1,5 @@
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
+# GPL-3.0-or-later - see LICENSE
 """GET /stats can be made to ask for the bearer token (--stats-auth); by default it stays open for the health probe."""
 from __future__ import annotations
 

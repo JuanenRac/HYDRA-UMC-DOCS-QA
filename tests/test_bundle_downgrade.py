@@ -1,3 +1,5 @@
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
+# GPL-3.0-or-later - see LICENSE
 """A reload does not go back to an older corpus release unless the operator allowed it."""
 from __future__ import annotations
 
