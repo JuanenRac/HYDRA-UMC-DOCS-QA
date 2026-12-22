@@ -12,7 +12,7 @@
     "src/hydra_umc_docs_qa/health_route.py": "81dcd10ef5be0d282794a8e92dee8fe1aebe94e699339d2a68de166b2b11cb23",
     "src/hydra_umc_docs_qa/server_identity.py": "b32490cd297c91940dc53fd7ee000850a7520ec94123b1d618df412aafa92a33",
     "src/hydra_umc_docs_qa/service_metrics.py": "aae9a8bd7f5be971431bc3a4af806ea889fcf998447f56f9e03b3a770b0a4cbb",
-    "tools/_doc_policy.py": "4bd48128dd2f4e35d65380ff657d33d39e7074faf588940c2e2e30a7b218ee0e",
+    "tools/_doc_policy.py": "c99a33d43d91417535fe22e697df8603eca68f6f528cffe8df842bcdb5b74576",
     "tools/_readme_parity.py": "273bab02bd6bbf0e1ea5dcb774a2adaf10891f8162e0a7dfa5bdb979f4b78fd0",
     "tools/build_test.py": "a94f109778a8b2d7b4628236af11c54b2b548b396d5564ae43349ec1ff35d4bc",
     "tools/ci_validate.py": "71e7923896de479b0ad8b412f0d601f44f77af15999cbd3b10425dc7f69d2412",

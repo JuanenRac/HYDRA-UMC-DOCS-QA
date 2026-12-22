@@ -8,6 +8,7 @@ All notable changes to this project are documented here.
 
 - The lock of the shared tools records the current text of `tools/status_lights.py` and `tools/universal_readme_check.py`.
 - The name and e-mail of the author are now in the file headers.
+- **The shared documentation policy is refreshed:** the build-script check no longer raises an error when `package.json` or its `scripts` is not an object; it reports a clear problem instead.
 
 ## [0.2.4] - A test keeps the query answer in the shape the server relays, plus a refreshed shared tool
 
