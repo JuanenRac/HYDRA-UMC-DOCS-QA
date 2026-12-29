@@ -1,0 +1,27 @@
+{
+  "screens": [
+    {
+      "file": "query.png",
+      "alt": {
+        "en": "Documentation query",
+        "es": "Consulta de documentación",
+        "fr": "Recherche documentaire",
+        "it": "Interrogazione della documentazione",
+        "de": "Dokumentationsabfrage",
+        "zh": "文档查询",
+        "ja": "ドキュメント検索",
+        "pt": "Consulta de documentação"
+      },
+      "caption": {
+        "en": "`query` returns the passages of the documents that answer a question, with their score and source.",
+        "es": "`query` devuelve los pasajes de los documentos que responden a una pregunta, con su puntuación y origen.",
+        "fr": "`query` renvoie les passages des documents qui répondent à une question, avec leur score et leur source.",
+        "it": "`query` restituisce i passaggi dei documenti che rispondono a una domanda, con punteggio e fonte.",
+        "de": "`query` liefert die Textstellen der Dokumente, die eine Frage beantworten, mit Bewertung und Quelle.",
+        "zh": "`query` 返回能回答问题的文档段落，并附分数和来源。",
+        "ja": "`query` は質問に答える文書の箇所を、スコアと出典付きで返します。",
+        "pt": "`query` devolve as passagens dos documentos que respondem a uma pergunta, com a pontuação e a origem."
+      }
+    }
+  ]
+}

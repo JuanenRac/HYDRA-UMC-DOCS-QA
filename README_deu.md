@@ -167,6 +167,16 @@ Voice-UI, Semantic-Planner) ein:
   stabilen Schlüssel, mit dem ein Aufrufer dieselbe Passage
   deterministisch wiederfinden kann.
 
+## 🖼️ Screenshots
+
+Aufgenommen auf einem Prüfstand mit erfundenen Beispieldaten und ohne eine echte Anlage dahinter.
+
+<p align="center">
+  <img src="images/screenshots/query.png" alt="Dokumentationsabfrage" width="100%">
+</p>
+
+<p align="center"><em>`query` liefert die Textstellen der Dokumente, die eine Frage beantworten, mit Bewertung und Quelle.</em></p>
+
 ## ✨ Funktionen
 
 * 🔍 **Lokale Vektorsuche (v0):** Echtes, stdlib-basiertes TF-IDF-Lexik-Retrieval über lokale Markdown-Dokumente. *(implementiert als echte lexikalische Suche - noch keine embedding-basierte semantische Suche, PDF-Ingestion und Embedding-Ähnlichkeit sind optional und standardmäßig aus; siehe die nächsten zwei Punkte und BUILD UND AUSFÜHRUNG unten)*
@@ -329,7 +339,7 @@ HYDRA-UMC-DOCS-QA/
 ├── docs/                                        die Kommandozeilen-Referenz
 ├── systemd/                                     Dienst-Unit für den CM5
 ├── tools/                                       Build- und Testläufer, Versionserhöhung, CI-Prüfer, README- und Bildgeneratoren samt Prüfungen
-├── images/                                      Banner und die Bilder der README
+├── images/                                      README-Banner und Screenshots
 ├── .github/                                     CI-Workflow und Issue-Vorlagen
 ├── pyproject.toml                               Paketmetadaten und Abhängigkeiten
 ├── hydra-umc.project.json                       Manifest: Version, Reifegrad, Familie

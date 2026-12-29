@@ -157,6 +157,16 @@ service into `docker-compose.yml` alongside its three siblings
   stable key a caller can use to deterministically recover the exact
   passage again.
 
+## 🖼️ Screenshots
+
+Captured on a test bench with made-up sample data and no real installation behind them.
+
+<p align="center">
+  <img src="images/screenshots/query.png" alt="Documentation query" width="100%">
+</p>
+
+<p align="center"><em>`query` returns the passages of the documents that answer a question, with their score and source.</em></p>
+
 ## ✨ Features
 
 * 🔍 **Local Vector Search (v0):** Real, stdlib-only TF-IDF lexical retrieval over local Markdown docs. *(implemented as real lexical search - not yet embedding-based semantic search, and PDF ingestion and embedding similarity are optional and off by default; see the next two bullets and BUILD & RUN below)*
@@ -317,7 +327,7 @@ HYDRA-UMC-DOCS-QA/
 ├── docs/                                        the command-line reference
 ├── systemd/                                     service unit for the CM5
 ├── tools/                                       build and test runner, version bump, CI validator, README and picture generators and checks
-├── images/                                      banner and the pictures of the README
+├── images/                                      README banner and screenshots
 ├── .github/                                     CI workflow and issue templates
 ├── pyproject.toml                               package metadata and dependencies
 ├── hydra-umc.project.json                       manifest: version, maturity, family
