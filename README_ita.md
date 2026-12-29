@@ -163,6 +163,16 @@ tre fratelli (VLA-Engine, Voice-UI, Semantic-Planner):
   ogni citazione una chiave stabile che chi la usa può sfruttare per
   recuperare di nuovo, in modo deterministico, lo stesso passaggio.
 
+## 🖼️ Schermate
+
+Catturate su un banco di prova con dati di esempio inventati e senza alcuna installazione reale dietro.
+
+<p align="center">
+  <img src="images/screenshots/query.png" alt="Interrogazione della documentazione" width="100%">
+</p>
+
+<p align="center"><em>`query` restituisce i passaggi dei documenti che rispondono a una domanda, con punteggio e fonte.</em></p>
+
 ## ✨ Funzionalità
 
 * 🔍 **Ricerca vettoriale locale (v0):** Vero recupero lessicale TF-IDF, solo stdlib, su documenti Markdown locali. *(implementato come vera ricerca lessicale - non ancora ricerca semantica basata su embedding, e l'ingestione PDF e la similarità per embedding sono facoltative e disattivate di default; vedi i due punti seguenti e BUILD ED ESECUZIONE sotto)*
@@ -324,7 +334,7 @@ HYDRA-UMC-DOCS-QA/
 ├── docs/                                        il riferimento della riga di comando
 ├── systemd/                                     unità di servizio per la CM5
 ├── tools/                                       esecutore di build e test, aumento di versione, validatore CI, generatori e controlli di README e immagini
-├── images/                                      banner e immagini del README
+├── images/                                      Banner e schermate del README
 ├── .github/                                     workflow CI e modelli di segnalazione
 ├── pyproject.toml                               metadati del pacchetto e dipendenze
 ├── hydra-umc.project.json                       manifesto: versione, maturità, famiglia

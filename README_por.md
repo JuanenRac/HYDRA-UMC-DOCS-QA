@@ -107,6 +107,16 @@ Este repositório é um **filho** da família Cognitive AI Node - o seu pai, o [
 * **Porque é que a similaridade por cosseno ordena os termos partilhados antes de os somar.** `dict.keys() & dict.keys()` é um conjunto, e a ordem de iteração de conjuntos do CPython depende da aleatorização do hash de cadeias por processo - somar termos de vírgula flutuante nessa ordem faria uma pontuação depender de qual processo por acaso executou a consulta, e não apenas do corpus e do texto da consulta. Ordenar primeiro torna a pontuação uma função pura e reproduzível das suas entradas reais.
 * **Porque é que as citações levam um `#index` e não apenas um nome de ficheiro.** Um simples nome de ficheiro não distingue duas secções que partilhem um título (ou, mais tarde, dois ficheiros ingeridos que partilhem um nome) - o `DocChunk.index` é a posição ordinal real de cada pedaço dentro da sua própria origem, dando a cada citação uma chave estável que um chamador pode usar para recuperar deterministicamente a passagem exata outra vez.
 
+## 🖼️ Capturas de ecrã
+
+Capturadas numa bancada de testes com dados de exemplo inventados e sem qualquer instalação real por trás.
+
+<p align="center">
+  <img src="images/screenshots/query.png" alt="Consulta de documentação" width="100%">
+</p>
+
+<p align="center"><em>`query` devolve as passagens dos documentos que respondem a uma pergunta, com a pontuação e a origem.</em></p>
+
 ## ✨ Funcionalidades
 
 * 🔍 **Pesquisa vetorial local (v0):** recuperação lexical TF-IDF real, só com a biblioteca padrão, sobre documentação Markdown local. *(implementado como pesquisa lexical real - ainda não pesquisa semântica baseada em embeddings, e a ingestão de PDF e a similaridade por embeddings são opcionais e estão desativadas por omissão; ver os dois pontos seguintes e COMPILAÇÃO E EXECUÇÃO abaixo)*
@@ -248,7 +258,7 @@ HYDRA-UMC-DOCS-QA/
 ├── docs/                                        a referência da linha de comandos
 ├── systemd/                                     unidade de serviço para o CM5
 ├── tools/                                       executor de compilação e testes, subida de versão, validador de CI, geradores e verificações de README e imagens
-├── images/                                      faixa e imagens do README
+├── images/                                      Banner e capturas do README
 ├── .github/                                     fluxo de CI e modelos de questões
 ├── pyproject.toml                               metadados do pacote e dependências
 ├── hydra-umc.project.json                       manifesto: versão, maturidade, família
