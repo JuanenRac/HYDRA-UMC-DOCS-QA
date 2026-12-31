@@ -263,7 +263,7 @@ HYDRA-UMC-DOCS-QA/
 │   ├── cache.py                                 ディスク上のインデックスキャッシュ
 │   ├── api.py access.py                         HTTP の窓口と任意のトークン
 │   └── main.py highlight.py                     コマンドラインと一致語の強調
-├── tests/                                       100 件
+├── tests/                                       316 件
 ├── docs/                                        コマンドラインのリファレンス
 ├── systemd/                                     CM5 用のサービスユニット
 ├── tools/                                       ビルド・テスト実行、バージョン引き上げ、CI 検証、README と図の生成・検査

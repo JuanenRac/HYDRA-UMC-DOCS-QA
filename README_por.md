@@ -254,7 +254,7 @@ HYDRA-UMC-DOCS-QA/
 │   ├── cache.py                                 cache do índice em disco
 │   ├── api.py access.py                         interface HTTP e o token opcional
 │   └── main.py highlight.py                     linha de comandos e realce de correspondências
-├── tests/                                       100 testes
+├── tests/                                       316 testes
 ├── docs/                                        a referência da linha de comandos
 ├── systemd/                                     unidade de serviço para o CM5
 ├── tools/                                       executor de compilação e testes, subida de versão, validador de CI, geradores e verificações de README e imagens
