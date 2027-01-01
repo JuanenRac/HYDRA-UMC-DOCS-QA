@@ -119,14 +119,14 @@
         {
           "name": "tests/",
           "desc": {
-            "en": "100 tests",
-            "es": "100 pruebas",
-            "de": "100 Tests",
-            "fr": "100 tests",
-            "it": "100 test",
-            "ja": "100 件",
-            "zh": "100 项测试",
-            "pt": "100 testes"
+            "en": "316 tests",
+            "es": "316 pruebas",
+            "de": "316 Tests",
+            "fr": "316 tests",
+            "it": "316 test",
+            "ja": "316 件",
+            "zh": "316 项测试",
+            "pt": "316 testes"
           }
         },
         {

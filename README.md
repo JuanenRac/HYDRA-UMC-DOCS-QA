@@ -323,7 +323,7 @@ HYDRA-UMC-DOCS-QA/
 │   ├── cache.py                                 on-disk index cache
 │   ├── api.py access.py                         HTTP surface and the optional token
 │   └── main.py highlight.py                     command line and match highlighting
-├── tests/                                       100 tests
+├── tests/                                       316 tests
 ├── docs/                                        the command-line reference
 ├── systemd/                                     service unit for the CM5
 ├── tools/                                       build and test runner, version bump, CI validator, README and picture generators and checks

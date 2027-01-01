@@ -259,7 +259,7 @@ HYDRA-UMC-DOCS-QA/
 │   ├── cache.py                                 磁盘上的索引缓存
 │   ├── api.py access.py                         HTTP 接口与可选令牌
 │   └── main.py highlight.py                     命令行与匹配高亮
-├── tests/                                       100 项测试
+├── tests/                                       316 项测试
 ├── docs/                                        命令行参考
 ├── systemd/                                     CM5 的服务单元
 ├── tools/                                       构建与测试运行器、版本提升、CI 校验、README 与图片的生成和检查

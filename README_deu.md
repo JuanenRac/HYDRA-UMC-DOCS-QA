@@ -335,7 +335,7 @@ HYDRA-UMC-DOCS-QA/
 │   ├── cache.py                                 Index-Cache auf der Platte
 │   ├── api.py access.py                         HTTP-Schnittstelle und das optionale Token
 │   └── main.py highlight.py                     Kommandozeile und Treffer-Hervorhebung
-├── tests/                                       100 Tests
+├── tests/                                       316 Tests
 ├── docs/                                        die Kommandozeilen-Referenz
 ├── systemd/                                     Dienst-Unit für den CM5
 ├── tools/                                       Build- und Testläufer, Versionserhöhung, CI-Prüfer, README- und Bildgeneratoren samt Prüfungen
